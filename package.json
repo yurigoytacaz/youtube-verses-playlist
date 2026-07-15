@@ -1,0 +1,20 @@
+{
+  "name": "youtube-trechos-svelte",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --port=5174",
+    "build": "vite build",
+    "build:static": "vite build --base=./",
+    "preview": "vite preview",
+    "predeploy": "npm run build:static",
+    "deploy": "gh-pages -d dist"
+  },
+  "devDependencies": {
+    "@sveltejs/vite-plugin-svelte": "latest",
+    "gh-pages": "^6.3.0",
+    "svelte": "latest",
+    "vite": "latest"
+  }
+}
